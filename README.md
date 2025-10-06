@@ -1,0 +1,1 @@
+# smol-gui-agent
